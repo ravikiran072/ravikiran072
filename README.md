@@ -2,11 +2,11 @@
 
 **Data scientist and veterinarian** · [LinkedIn](https://www.linkedin.com/in/ravikiran-keshava-murthy-4a2904106/) · [Google Scholar](https://scholar.google.com/citations?user=4ynNggoAAAAJ&hl=en) · [Live apps on Posit](https://connect.posit.cloud/ravikiran072)
 
-I build models and interactive tools to help public health teams decide where to invest in prevention. My work spans **machine learning, forecasting and health economics**. I use Python, R and SQL for analysis and build dashboards in Shiny and Streamlit.
+I build models and interactive tools to help public health teams decide where to invest in prevention. My work spans **statistical analysis, machine learning, forecasting, and health economics**. I use Python, R, and SQL for analysis and build dashboards in Shiny and Streamlit.
 
 ## Public health analytics at CDC
 
-I’ve led analyses of vaccination costs and disease burden and presented findings to decision-makers at CDC and the World Health Organization. I maintain surveillance code on [CDC GitLab](https://git.cdc.gov/mfl3), where access to individual repositories may vary.
+I’ve led analyses of vaccination costs and disease burden. I’ve presented the findings to CDC leaders, state and local health departments, public health officials in partner countries, and international organizations such as the World Health Organization. I maintain surveillance code on [CDC GitLab](https://git.cdc.gov/mfl3), where access to individual repositories may vary.
 
 ## Public demos on Posit Connect Cloud
 
