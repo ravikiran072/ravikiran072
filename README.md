@@ -1,6 +1,6 @@
 # Ravikiran Keshava Murthy, BVSc, MVSc, PhD
 
-**Data scientist and veterinarian** · [LinkedIn](https://www.linkedin.com/in/ravikiran-keshava-murthy-4a2904106/) · [Google Scholar](https://scholar.google.com/citations?user=4ynNggoAAAAJ&hl=en) · [Live apps on Posit](https://connect.posit.cloud/ravikiran072)
+**Data scientist, epidemiologist, and veterinarian** · [LinkedIn](https://www.linkedin.com/in/ravikiran-keshava-murthy-4a2904106/) · [Google Scholar](https://scholar.google.com/citations?user=4ynNggoAAAAJ&hl=en) · [Live apps on Posit](https://connect.posit.cloud/ravikiran072)
 
 I build models and interactive tools to help public health teams decide where to invest in prevention. My work spans **statistical analysis, machine learning, forecasting, and health economics**. I use Python, R, and SQL for analysis and build dashboards in Shiny and Streamlit.
 
