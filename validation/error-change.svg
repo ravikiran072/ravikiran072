@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 216" width="880" height="216" role="img" aria-labelledby="title desc">
+  <title id="title">Change in root mean squared error after adding one predictor</title>
+  <desc id="desc">For the random forest with 14 predictors instead of 13, holdout error decreased 2.04 percent. Mean training cross-validation error increased 0.78 percent. Lower is better.</desc>
+  <rect width="880" height="216" rx="14" fill="#F2F6F8"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#112F45">
+    <text x="28" y="38" font-weight="700" font-size="22">Change in prediction error</text>
+    <text x="852" y="37" text-anchor="end" font-size="17" fill="#405B6D">14 vs. 13 predictors · Lower is better</text>
+    <path d="M28 56H852" stroke="#CBD9DF"/>
+    <g stroke="#CCD9DF" stroke-dasharray="3 4">
+      <path d="M344 72V175M464 72V175M704 72V175M824 72V175"/>
+    </g>
+    <path d="M584 70V176" stroke="#547184" stroke-width="1.5"/>
+    <text x="28" y="103" font-size="19" font-weight="600">County holdout</text>
+    <text x="28" y="159" font-size="19" font-weight="600">Cross-validation</text>
+    <path d="M584 82H343.2Q339.2 82 339.2 86V106Q339.2 110 343.2 110H584Z" fill="#08776F"/>
+    <path d="M584 138H673.6Q677.6 138 677.6 142V162Q677.6 166 673.6 166H584Z" fill="#BD591A"/>
+    <g font-size="20" font-weight="700">
+      <text x="326" y="103" fill="#06635E" text-anchor="end">−2.04%</text>
+      <text x="690" y="159" fill="#9D420D">+0.78%</text>
+    </g>
+    <g font-size="15" fill="#445E70" text-anchor="middle">
+      <text x="344" y="198">−2%</text><text x="464" y="198">−1%</text><text x="584" y="198">0</text><text x="704" y="198">+1%</text><text x="824" y="198">+2%</text>
+    </g>
+  </g>
+</svg>
