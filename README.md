@@ -14,7 +14,6 @@ I’ve led analyses of vaccination costs and disease burden. I’ve presented th
 | :--- | :--- |
 | **What is the value of a public health service?** | [U.S. economic analysis](https://ravikiran072-epiaid26-rabies-economics.share.connect.posit.cloud/) compares costs and benefits with and without public health testing and risk assessments. |
 | **Did cases rise, or did testing increase?** | [National surveillance](https://ravikiran072-rabies-epiaid26-trend.share.connect.posit.cloud/) shows positive counts, testing volume and positivity across 49 reporting areas. |
-| **Can we combine these reports?** | [California county surveillance](https://ravikiran072-rabies-epiaid26-ca-trend.share.connect.posit.cloud/) checks reporting dates and missing observations before pooling county results. |
 
 ## Selected research and code
 
